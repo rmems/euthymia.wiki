@@ -12,5 +12,3 @@
 The root Cargo manifest defines the Rust workspace and common dependencies. The tracked placeholder files reserve directory structure for later stages.
 
 Sources [repository layout](https://github.com/rmems/euthymia/blob/5242dca54225ae3862d4e5999cab107e927939fa/README.md), [workspace](https://github.com/rmems/euthymia/blob/5242dca54225ae3862d4e5999cab107e927939fa/Cargo.toml), [gold review notes](https://github.com/rmems/euthymia/blob/5242dca54225ae3862d4e5999cab107e927939fa/data/gold/REVIEW_NOTES.md).
-
-[Corresponding Devin workspace page](https://app.devin.ai/org/your-organization-d33af45a/wiki/rmems/euthymia/page/1.1?branch=main).
