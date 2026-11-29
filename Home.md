@@ -16,4 +16,7 @@ The pinned revision contains the contract, coverage and difficulty matrices, SFT
 - [Record schemas and validation](Record-Schemas-and-Validation)
 - [Gold data and pipeline roadmap](Gold-Data-and-Pipeline-Roadmap)
 
-[Repository README](https://github.com/rmems/euthymia/blob/5242dca54225ae3862d4e5999cab107e927939fa/README.md)
+## References
+
+- [Repository README](https://github.com/rmems/euthymia/blob/5242dca54225ae3862d4e5999cab107e927939fa/README.md)
+- [Devin DeepWiki workspace page](https://app.devin.ai/org/your-organization-d33af45a/wiki/rmems/euthymia?branch=main) (Devin sign-in may be required).
